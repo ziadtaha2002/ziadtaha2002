@@ -10,37 +10,74 @@
 ###
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=;Hi%20👋,%20I'm%20Zaid%20Taha%20;Backend%20Developer%20(.NET);Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=9932cc&vCenter=true&size=22">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=;Welcome%20to%20my%20profile!;I'm%20Zaid%20Taha;Backend%20Developer%20|%20.NET%20Enthusiast;Building%20scalable%20systems&font=Fira%20Code&center=true&width=440&height=45&color=0077B5&vCenter=true&size=22">
   </a>
 </p>
 
-<h2 align="center" ></h1>
-<img align="right" alt"Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ziadtaha2002&label=Profile%20views&color=0e75b6&style=flat" alt="ziadtaha2002" /> </p>
-
-- 🌱 I’m currently diving deep into **Backend Development & System Architecture**
-- 💬 Ask me about **.NET, C#, and Entity Framework**
-- 📫 How to reach me **ziadtaha567@gmail.com**
-- 📞 Connect with me: (+20) 01030931232
-
-<h3 align="left"> 🛠 &nbsp;Languages, Tools and Technologies</h3>
-<p align="left"> 
-  <!-- Backend & Database -->
-  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="45" height="45"/> </a> 
-  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="45" height="45"/> </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="45" height="45"/> </a>
-  
-  <!-- Android & Languages (Old but still relevant) -->
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" width="45" height="45"/> </a> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="45" height="45"/> </a>  
-  
-  <!-- Tools -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/> </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/> </a> 
+<h2 align="center">👨‍💻 About Me</h2>
+<p align="center">
+  I'm a passionate <strong>Backend Developer</strong> with a strong foundation in building scalable, secure, and high-performance systems using <strong>C# and .NET</strong>. <br>
+  I transitioned from Android development, which gave me a solid understanding of how applications work end-to-end.
 </p>
 
-<br/>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ziadtaha2002&show_icons=true&locale=en&layout=compact&theme=radical&color=9932cc" alt="most used languages" />
-<br/>
-<br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ziadtaha2002&label=Profile%20views&color=0077B5&style=flat" alt="ziadtaha2002" /> 
+</p>
+
+### 🚀 &nbsp; Current Focus
+- 🌱 I’m currently mastering **System Architecture & Clean Code**
+- 💬 Ask me about **.NET Core, Entity Framework, SQL, and REST APIs**
+- 📫 Reach me at: **ziadtaha567@gmail.com**
+- 📞 Connect with me: **(+20) 01030931232**
+
+---
+
+<h3 align="center">🛠️ Tech Stack</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="96">
+      <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" /></a><br>C#
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" width="48" height="48" alt=".NET" /></a><br>.NET
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="48" height="48" alt="SQL Server" /></a><br>SQL Server
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="48" height="48" alt="Git" /></a><br>Git
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" /></a><br>Linux
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="48" height="48" alt="Kotlin" /></a><br>Kotlin
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" /></a><br>Java
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-plain-wordmark.svg" width="48" height="48" alt="Android" /></a><br>Android
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="48" height="48" alt="GitHub" /></a><br>GitHub
+    </td>
+    <td align="center" width="96">
+      <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="48" height="48" alt="Postman" /></a><br>Postman
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=ziadtaha2002&show_icons=true&theme=radical&hide_border=true&title_color=0077B5&icon_color=0077B5" alt="Zaid's GitHub Stats" />
+  <br><br>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ziadtaha2002&theme=radical&hide_border=true" alt="Zaid's Streak" />
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ziadtaha2002&show_icons=true&locale=en&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</div>
